@@ -62,4 +62,4 @@ is just one possible ordering).
 ## Execution
 I have packed the project into the [game.jar](https://github.com/lelelulu/TwistGame/blob/master/comp1110-ass2-tue08k-master/game.jar) file which can be executed. 
 
-More project details please see the README.md in the project package.
+More project details please see the [README.md](https://github.com/lelelulu/TwistGame/blob/master/comp1110-ass2-tue08k-master/README.md) in the project package.
