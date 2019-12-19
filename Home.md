@@ -59,7 +59,7 @@ is just one possible ordering).
 ## Basic Ideas and demo
 [basic ideas and demo](https://sm.ms/image/YGTUJoaQwOkzuDK)
 
-## game.jar
-I have packed the project into the game.jar file which can be executed. 
+## Execution
+I have packed the project into the [game.jar](https://github.com/lelelulu/TwistGame/blob/master/comp1110-ass2-tue08k-master/game.jar) file which can be executed. 
 
 More project details please see the README.md in the project package.
