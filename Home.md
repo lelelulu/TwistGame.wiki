@@ -1,10 +1,10 @@
 Welcome to the TwistGame wiki!
 
-## Project period
-From 10/10/2018 To 11/10/2018,  Postgraduate group project 
-
 # TwistGame
 In this assignment you will exercise a number of major themes of the course, including software design and implementation, using development tools such as Git and IntelliJ, using JavaFX to build a user interface.   Above all, this assignment will emphasize group work.
+
+## Project Period
+From 10/10/2018 To 11/10/2018,  Postgraduate group project 
 
 ## Problem Description
 
@@ -12,6 +12,11 @@ The assignment involves implementing in Java, a board game called [IQ-twist](htt
 made by the games developer [SmartGames](http://www.smartgames.eu/en).
 
 iqtwist picture: [iqtwist.png](https://i.loli.net/2019/12/15/XaUmdJZjnwofstc.png)
+
+## Team structure and roles 
++ Le Fang  - team leader, difficult  tasks 
++ Yajing Wang  - notetaker,  basic tasks 3,4
++ Esra - documentation checker
 
 ### Objective 
 
