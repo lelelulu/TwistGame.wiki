@@ -4,7 +4,7 @@ Welcome to the TwistGame wiki!
 In this assignment you will exercise a number of major themes of the course, including software design and implementation, using development tools such as Git and IntelliJ, using JavaFX to build a user interface.   Above all, this assignment will emphasize group work.
 
 ## Project Period
-From 10/10/2018 To 11/10/2018,  Postgraduate group project 
+From 10/10/2018 To 10/11/2018,  Postgraduate group project 
 
 ## Problem Description
 
